@@ -1,25 +1,17 @@
 #include <iostream>
-
-std::string check_even_odd(int number) {
-    if (number % 2 == 0) {
-        return "Even";
-    } else {
-        return "Odd";
-    }
-}
+using namespace std;
 
 int main() {
-    int num;
-    std::cout << "Enter an integer: ";
-    std::cin >> num;
-    
-    if (std::cin.fail()) {
-        std::cout << "Invalid input. Please enter a valid integer." << std::endl;
-        return 1;
+    int number;
+
+    cout << "Enter a number: ";
+    cin >> number;
+
+    if (number % 2 == 0) {
+        cout << "The number is Even." << endl;
+    } else {
+        cout << "The number is Odd." << endl;
     }
-    
-    std::string result = check_even_odd(num);
-    std::cout << "The number " << num << " is " << result << "." << std::endl;
-    
+
     return 0;
 }
