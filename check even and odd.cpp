@@ -1,10 +1,6 @@
 #include <iostream>
 
 std::string check_even_odd(int number) {
-    /**
-     * Function to check if a number is even or odd.
-     * Returns "Even" if the number is even, "Odd" otherwise.
-     */
     if (number % 2 == 0) {
         return "Even";
     } else {
